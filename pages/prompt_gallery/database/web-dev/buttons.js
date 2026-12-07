@@ -1,6 +1,6 @@
 export const buttonsData = [
   {
-    id: "wd-btn-01",
+    id: "buttons_01",
     category: "Button",
     title: "Neon Glow Button",
     prompt: "Create a modern button component with dark theme, neon blue glow on hover, rounded corners, and smooth transition effects using Tailwind CSS.",
@@ -20,7 +20,7 @@ export const buttonsData = [
     subject: "Component"
   },
   {
-    id: "wd-btn-02",
+    id: "buttons_02",
     category: "Button",
     title: "Glassmorphism CTA",
     prompt: "Create an elegant 'Glassmorphism' style Call-to-Action (CTA) button. The design must include a semi-transparent frosted glass background (backdrop-blur), a subtle white or light border to define the edge, and clear, legible typography.\\n\\nImplementation Rules:\\n- If integrating into an existing repository, ensure the glass effect overlays seamlessly over the existing background context and adapts to the current color scheme.\\n- If standalone, include a colorful placeholder background behind the button to demonstrate the frosted effect.",
@@ -36,7 +36,7 @@ export const buttonsData = [
     subject: "Component"
   },
   {
-    id: "wd-btn-03",
+    id: "buttons_03",
     category: "Button",
     title: "Glassmorphism CTA",
     prompt: "Create a stunning, premium-quality modern button using HTML, CSS, and JavaScript. Design Style: Futuristic Glassmorphism with a premium Purple-Blue Gradient. Visual Requirements: Beautiful purple, indigo, and blue gradient background Smooth rounded corners with a sophisticated appearance.- Subtle glass-like border with transparency. Soft glowing shadow around the button.Modern typography with medium-to-bold font weight.Include a stylish sparkle icon on the left and an animated arrow icon on the right.Animations & Interactions: Smooth hover animation with a slight upward movement and scale effect.Glowing shadow intensifies on hover. Arrow smoothly moves diagonally upward on hover. Add a subtle light-shimmer effect across the button. On click, create a realistic press-down animation.Smooth transitions without lag or excessive animation. Technical Requirements: Use pure HTML, CSS, and vanilla JavaScript.  Write clean, organized, reusable code.  Make the button fully responsive for mobile and desktop.  Ensure accessibility with proper focus and keyboard interaction. Use CSS variables for easy customization. Avoid external libraries and frameworks. Background: Dark premium background (#0c0c16). Button Text: (Get Started) Final Goal: Create a visually impressive, elegant, futuristic button that looks like a premium SaaS website component, with polished animations and professional UI quality.",
@@ -154,7 +154,7 @@ function buttonClick() {
     subject: "Component"
   },
   {
-    id: "wd-btn-03",
+    id: "buttons_04",
     category: "Button",
     title: "Glassmorphism CTA",
     prompt: "Create a stunning, premium-quality modern button using HTML, CSS, and JavaScript. Design Style: Futuristic Glassmorphism with a premium Purple-Blue Gradient. Visual Requirements: Beautiful purple, indigo, and blue gradient background Smooth rounded corners with a sophisticated appearance.- Subtle glass-like border with transparency. Soft glowing shadow around the button.Modern typography with medium-to-bold font weight.Include a stylish sparkle icon on the left and an animated arrow icon on the right.Animations & Interactions: Smooth hover animation with a slight upward movement and scale effect.Glowing shadow intensifies on hover. Arrow smoothly moves diagonally upward on hover. Add a subtle light-shimmer effect across the button. On click, create a realistic press-down animation.Smooth transitions without lag or excessive animation. Technical Requirements: Use pure HTML, CSS, and vanilla JavaScript.  Write clean, organized, reusable code.  Make the button fully responsive for mobile and desktop.  Ensure accessibility with proper focus and keyboard interaction. Use CSS variables for easy customization. Avoid external libraries and frameworks. Background: Dark premium background (#0c0c16). Button Text: (Get Started) Final Goal: Create a visually impressive, elegant, futuristic button that looks like a premium SaaS website component, with polished animations and professional UI quality.",

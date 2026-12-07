@@ -1,6 +1,6 @@
 export const layoutsData = [
   {
-    id: "wd-layout-01",
+    id: "layouts_01",
     category: "Layouts",
     title: "Holy Grail Layout",
     prompt: "Create a 'Holy Grail Layout' structural shell. It must include a persistent Header at the top, a persistent Footer at the bottom, and a main content area in the middle that is split into 3 columns: a left sidebar, a wide main content area, and a right sidebar. Ensure the footer sticks to the bottom even if the content is short.",
@@ -40,7 +40,7 @@ export const layoutsData = [
     subject: "Structure"
   },
   {
-    id: "wd-layout-02",
+    id: "layouts_02",
     category: "Layouts",
     title: "12-Column Grid",
     prompt: "Set up a standard '12-Column Grid' wrapper. Include placeholder blocks demonstrating how to span 3, 4, 6, and 12 columns responsively. Use Tailwind CSS grid utilities if applicable.",
@@ -90,7 +90,7 @@ export const layoutsData = [
     subject: "Structure"
   },
   {
-    id: "wd-layout-03",
+    id: "layouts_03",
     category: "Layouts",
     title: "Narrow Reading Container",
     prompt: "Create a 'Narrow Reading Container' layout. Apply a maximum width (around 65ch or 700px) and center it horizontally to provide the optimal line length for reading long-form typography.",
@@ -119,7 +119,7 @@ export const layoutsData = [
     subject: "Structure"
   },
   {
-    id: "wd-layout-04",
+    id: "layouts_04",
     category: "Layouts",
     title: "Large Multi-Column Footer",
     prompt: "Create a 'Large Multi-Column Footer'. Include a company bio column, 3 columns for sitemap links, and a bottom edge with legal links and copyright.",
@@ -196,7 +196,7 @@ export const layoutsData = [
     subject: "Structure"
   },
   {
-    id: "wd-layout-05",
+    id: "layouts_05",
     category: "Layouts",
     title: "Social User Profile",
     prompt: "Create a 'Social User Profile' page layout. It must include a cover banner image at the top, a profile avatar overlapping the banner, user stats (like followers/following), and a timeline feed of their posts below.",
