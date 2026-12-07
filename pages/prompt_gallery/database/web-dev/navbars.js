@@ -1,6 +1,6 @@
 export const navbarsData = [
   {
-    id: "wd-nav-01",
+    id: "navbars_01",
     category: "Navbars",
     title: "Glassmorphism Header",
     prompt: "Create a 'Glassmorphism Navbar'. The header background must be semi-transparent with a frosted glass blur effect (backdrop-filter: blur). It must seamlessly overlay the page content below it. Keep text contrast high.\n\nImplementation Rules:\n- If integrating into an existing repository, verify that the browser support for backdrop-filter aligns with project requirements and use appropriate fallbacks.\n- If standalone, include a colorful background behind the content area to demonstrate the glass blur effect.\n[Custom Instructions]: Modern black and white color.",

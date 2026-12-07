@@ -1,6 +1,6 @@
 export const cardsData = [
   {
-    id: "wd-card-01",
+    id: "cards_01",
     category: "Cards",
     title: "Glassmorphism Profile Card",
     prompt: "Design a profile card with glassmorphism effect, subtle border, blurred background, containing a profile image, name, role, and social links.",
@@ -26,7 +26,7 @@ export const cardsData = [
   },
   {
     
-    id: "wd-card-02",
+    id: "cards_02",
     category: "Cards",
     title: "Glassmorphism CTA",
     prompt: "Create a visually stunning, premium-quality modern UI card component using HTML, CSS, and vanilla JavaScript. Component Name: Premium Gradient Glassmorphism Card Design Category: Modern Interactive Content Card Design Style: - Premium Dark UI with Glassmorphism - Elegant purple, indigo and blue ambient gradients.- Sophisticated rounded corners.- Subtle translucent borders. - Soft ambient glow effects. Card Structure:1. Top section with a modern icon.2. Small status badge such as (POPULAR).3. Bold, elegant card heading. 4. Short descriptive paragraph. 5. Bottom section with a subtle divider. 6. Footer text and a stylish arrow icon.Visual Effects:- Smooth gradient background.- Subtle blurred radial glow.- Glass-like border and depth.- Soft shadows.- Balanced spacing and typography.Hover Animations:- Card smoothly lifts upward.- Border glow becomes more visible.- Ambient background glow intensifies.- Arrow icon rotates smoothly.- All transitions should feel natural and premium. Technical Requirements: - Pure HTML, CSS and vanilla JavaScript. - Fully responsive on mobile, tablet and desktop.- Clean and reusable code- Use CSS variables for easy customization.- Proper semantic HTML and accessibility.- No external libraries or frameworks.- Avoid excessive animations and visual clutter.Background: #0c0c16 Card Title: Creative Studio Description: Transform your creative ideas into stunning digital experiences with modern tools. Final Goal: Create a polished, futuristic, production-ready card that looks like a premium SaaS product interface rather than a basic HTML card.",
@@ -217,7 +217,7 @@ function openCard() {
   },
   {
     
-    id: "wd-btn-02",
+    id: "cards_03",
     category: "Button",
     title: "Glassmorphism CTA",
     prompt: "Design a premium, modern Floating 3D Image Showcase Card using HTML, CSS and vanilla JavaScript.Design requirements: - Elegant dark background with a premium aesthetic.- Large cinematic image at the top.- Rounded 24px card corners.- Floating glassmorphism badge on the top-left- Floating rating badge on the top-right.- Smooth image zoom on hover.- Premium title and subtle description.- Bottom footer with an elegant CTA and animated arrow.- Soft depth shadows and subtle glowing effects.- Smooth card lift and scale animation on hover.- Responsive layout for all screen sizes.- Clean semantic HTML and reusable CSS.- No external frameworks or unnecessary dependencies.The final result should look like a high-end travel, photography or creative portfolio website component.",
